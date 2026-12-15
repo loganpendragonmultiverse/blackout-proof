@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased · December 14, 2026
+
+- Verify a PDF handoff before reviewing findings.
+
 ## 1.3.1 - 2026-10-21
 
 - Repeat the original quality and shipped-dependency audit in tagged builds, reject tag/project/runtime/package metadata mismatches, and emit SHA256SUMS over the exact built payloads.

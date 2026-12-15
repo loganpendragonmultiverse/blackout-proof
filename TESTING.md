@@ -54,3 +54,7 @@ typing, full coverage-gated suite and shipped-dependency audit, verifies exact
 wheel/sdist names and metadata, and emits SHA256SUMS. Native Linux OCR acceptance,
 independent installed-artifact review and public/Forge verification remain separate
 required release gates. The workflow does not publish a release automatically.
+
+## Verify a PDF handoff before reviewing findings
+
+Run python -m blackout_proof.receipt page.pdf SHA256 with the digest printed by Screenshot Redaction Assistant. A mismatch stops the report. Matching bytes establish file identity only. Review visible content independently.
